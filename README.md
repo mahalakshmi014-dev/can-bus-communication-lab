@@ -30,3 +30,11 @@ CAN (Controller Area Network) is a robust serial communication protocol widely u
 - Multithreading for concurrent node simulation
 
 ## How to Run
+pip install python-can
+python can_simulation.py
+
+## Output
+See uploaded screenshot for simulation output showing sent and received CAN messages with IDs, RPM, and temperature values.
+
+## Real-World Application
+This simulates the kind of CAN communication used in autonomous vehicle systems (e.g., ESP32-based Drive-By-Wire systems) where multiple ECUs exchange sensor and control data over a shared bus.
